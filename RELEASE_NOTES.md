@@ -1,3 +1,10 @@
+# roo_powersafefs 1.1.2
+
+- Upgrade the Bazel dependencies `roo_threads` from 1.4.0 to 1.4.1 and `roo_testing` from 2.7.0 to 3.0.0.
+- Update the ESP32, ESP32-C3, and ESP32-S3 Bazel profiles to use `IDF_VER` supplied by the selected `roo_testing` platform instead of hardcoding ESP-IDF v6.0.2.
+
+---
+
 # roo_powersafefs 1.1.1
 
 - Fix Arduino dependency discovery by including `roo_threads.h` directly from `roo_powersafefs.h`.
